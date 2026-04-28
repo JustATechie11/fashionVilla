@@ -1,0 +1,23 @@
+{
+  "project_name": "FASHION VILLA",
+  "visual_concept": "Stitch & Structural Grit",
+  "image_generation_prompt": {
+    "subject": "Macro close-up of a premium oversized black heavyweight hoodie",
+    "focal_point": "Intricate exposed neon green overlock stitching running along the shoulder and hood seams",
+    "texture_details": [
+      "Coarse technical cotton grain",
+      "Reinforced zig-zag stitch patterns",
+      "High-density embroidery textures",
+      "Tactile industrial finish"
+    ],
+    "lighting": "Cinematic dramatic shadows, harsh edge lighting to highlight fabric fibers and thread depth",
+    "color_palette": {
+      "base": "Deep Charcoal / Obsidian Black",
+      "accent": "Electric Neon Green thread",
+      "secondary": "Subtle metallic silver hardware"
+    },
+    "composition": "Asymmetric, minimalist, high-fashion editorial style, sharp focus, 8k resolution",
+    "vibe": "Cyber-industrial, Neo-brutalist, futuristic manufacturing"
+  },
+  "ui_implementation_note": "Use this image as a background layer with a parallax 'Antigravity' scroll effect to create depth behind the main typography."
+}
